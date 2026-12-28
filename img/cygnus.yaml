@@ -30,13 +30,13 @@ layers:
   - M
   - ','
   - .
-  - QU
+  - /
   - Q
   - F
   - SPACE
-  - BACK SPACE
-  - F
-  - F
+  - A
+  - B
+  - C
   ROMAK:
   - Q
   - B
