@@ -1,3 +1,4 @@
+layout: {zmk_keyboard: cygnus}
 layers:
   QWERTY:
   - Q
@@ -30,12 +31,12 @@ layers:
   - ','
   - .
   - QU
-  - {t: QWERTY, h: toggle}
-  - {t: REPEAT, h: FUN}
-  - {t: SPACE, h: LOWER}
-  - {t: BACK SPACE, h: RAISE}
-  - {t: LSHFT, h: NAV}
-  - {t: ROMAK, h: toggle}
+  - Q
+  - F
+  - SPACE
+  - BACK SPACE
+  - F
+  - F
   ROMAK:
   - Q
   - B
