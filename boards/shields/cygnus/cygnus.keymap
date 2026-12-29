@@ -75,7 +75,7 @@
         window_swap {
             timeout-ms = <30>;
             key-positions = <2 3>;
-            bindings = <&kp LG(GRAVE)>
+            bindings = <&kp LG(GRAVE)>;
         };
         combo_COLON {
             timeout-ms = <30>;
